@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dean Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">Online Feedback Collector - Dean</div>
+        <div class="row">
+            <span id="headerUser" class="user-chip"></span>
+            <button id="logoutBtn" class="btn-danger" type="button">Logout</button>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="card">
+            <div class="row">
+                <h2 style="margin: 0">Term Summary</h2>
+                <label for="termId" style="margin: 0 0 0 auto">Term ID</label>
+                <input id="termId" type="number" value="20241" style="width: 140px" />
+                <button id="loadSummaryBtn" class="btn-primary" type="button">Load Summary</button>
+            </div>
+
+            <div id="deanMessage" class="message"></div>
+
+            <div class="table-wrap" style="margin-top: 12px">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Offering ID</th>
+                            <th>Faculty</th>
+                            <th>Subject</th>
+                            <th>Section</th>
+                            <th>Responses</th>
+                            <th>Average</th>
+                            <th>Min</th>
+                            <th>Max</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="summaryTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="row">
+                <h2 style="margin: 0">Question-wise Summary</h2>
+                <label for="offeringIdInput" style="margin: 0 0 0 auto">Offering ID</label>
+                <input id="offeringIdInput" type="number" placeholder="5001" style="width: 140px" />
+                <button id="loadQuestionBtn" class="btn-secondary" type="button">Load Questions</button>
+            </div>
+
+            <div class="table-wrap" style="margin-top: 12px">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Question</th>
+                            <th>Responses</th>
+                            <th>Average</th>
+                            <th>Min</th>
+                            <th>Max</th>
+                        </tr>
+                    </thead>
+                    <tbody id="questionTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/dean.js"></script>
+</body>
+
+</html>

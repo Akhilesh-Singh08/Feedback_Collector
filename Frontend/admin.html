@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="admin-page">
+    <header class="topbar">
+        <div class="brand">Online Feedback Collector - Admin</div>
+        <div class="row">
+            <span id="headerUser" class="user-chip"></span>
+            <button id="logoutBtn" class="btn-danger" type="button">Logout</button>
+        </div>
+    </header>
+
+    <main class="page admin-shell">
+        <section class="card admin-hero">
+            <div>
+                <p class="admin-hero-label">Academic Administration</p>
+                <h1>Operations Console</h1>
+                <p class="muted">Manage user credentials and student contact records with role-based access control.</p>
+            </div>
+            <div class="admin-hero-meta">
+                <span>Department Support Panel</span>
+            </div>
+        </section>
+
+        <section class="admin-grid">
+            <article class="card admin-card admin-card-security">
+                <div class="admin-card-head">
+                    <p class="admin-chip">Account Security</p>
+                    <h2>Reset User Password</h2>
+                    <p class="muted">Reset credentials for authenticated platform users.</p>
+                </div>
+                <form id="resetPasswordForm" class="admin-form">
+                    <div class="form-field">
+                        <label for="targetUserId">Target User ID</label>
+                        <input id="targetUserId" type="number" required />
+                    </div>
+                    <div class="form-field">
+                        <label for="newPassword">New Password</label>
+                        <input id="newPassword" type="text" required />
+                    </div>
+                    <div class="admin-form-actions">
+                        <button class="btn-primary" type="submit">Reset Password</button>
+                    </div>
+                </form>
+                <div id="passwordMessage" class="message"></div>
+            </article>
+
+            <article class="card admin-card admin-card-email">
+                <div class="admin-card-head">
+                    <p class="admin-chip">Student Records</p>
+                    <h2>Update Student Email</h2>
+                    <p class="muted">Update primary student email addresses for official communication.</p>
+                </div>
+                <form id="updateEmailForm" class="admin-form">
+                    <div class="form-field">
+                        <label for="studentId">Student ID</label>
+                        <input id="studentId" type="number" required />
+                    </div>
+                    <div class="form-field">
+                        <label for="newEmail">New Email</label>
+                        <input id="newEmail" type="email" required />
+                    </div>
+                    <div class="admin-form-actions">
+                        <button class="btn-secondary" type="submit">Update Email</button>
+                    </div>
+                </form>
+                <div id="emailMessage" class="message"></div>
+            </article>
+        </section>
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

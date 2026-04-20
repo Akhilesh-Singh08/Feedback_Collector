@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">Online Feedback Collector - Student</div>
+        <div class="row">
+            <span id="headerUser" class="user-chip"></span>
+            <button id="logoutBtn" class="btn-danger" type="button">Logout</button>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="card">
+            <h2>Profile</h2>
+            <div id="studentProfile" class="grid-3 muted">Loading profile...</div>
+        </section>
+
+        <section class="card">
+            <div class="row">
+                <h2 style="margin: 0">Assigned Subjects and Faculty</h2>
+                <div style="margin-left: auto" class="row">
+                    <label for="feedbackCycleId" style="margin: 0">Feedback Cycle ID</label>
+                    <input id="feedbackCycleId" type="number" value="1" style="width: 110px" />
+                    <button id="refreshBtn" class="btn-secondary" type="button">Refresh</button>
+                </div>
+            </div>
+
+            <div id="studentMessage" class="message"></div>
+
+            <div class="table-wrap" style="margin-top: 12px">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Faculty</th>
+                            <th>Section</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="offeringsTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/student.js"></script>
+</body>
+
+</html>

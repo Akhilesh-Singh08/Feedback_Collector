@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Feedback Collector - Login</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <main class="login-layout">
+        <section class="card login-card">
+            <h1>Online Feedback Collector</h1>
+            <p class="muted">Login to continue as Student, Dean, or Admin.</p>
+
+            <form id="loginForm">
+                <div>
+                    <label for="username">Username</label>
+                    <input id="username" name="username" placeholder="Enter username" required />
+                </div>
+
+                <div style="margin-top: 10px">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" placeholder="Enter password" required />
+                </div>
+
+                <div style="margin-top: 14px" class="row">
+                    <button class="btn-primary" type="submit">Login</button>
+                    <button id="fillDemo" class="btn-muted" type="button">Fill Demo</button>
+                </div>
+            </form>
+
+            <div id="loginMessage" class="message"></div>
+        </section>
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>

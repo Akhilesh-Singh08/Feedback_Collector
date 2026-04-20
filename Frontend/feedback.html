@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Submit Feedback</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">Submit Feedback</div>
+        <div class="row">
+            <span id="headerUser" class="user-chip"></span>
+            <button id="backBtn" class="btn-muted" type="button">Back</button>
+            <button id="logoutBtn" class="btn-danger" type="button">Logout</button>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="card">
+            <h2 id="feedbackTitle">Feedback Form</h2>
+            <p id="feedbackMeta" class="muted"></p>
+
+            <form id="feedbackForm"></form>
+
+            <div id="feedbackMessage" class="message"></div>
+        </section>
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/feedback.js"></script>
+</body>
+
+</html>
